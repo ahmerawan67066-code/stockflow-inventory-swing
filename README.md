@@ -1,4 +1,4 @@
-# StockFlow — Inventory Management System
+# StockFlow: Inventory Management System
 
 **StockFlow** is a desktop inventory and stock control application built with **Java**, **Java Swing / Java2D**, **JDBC**, and **MySQL**. It combines a dark glassmorphic interface over a real-time 3D wireframe backdrop with live KPI tracking, valuation analytics, low-stock alerts, CSV export, and an automatic **Local SQL Mode** fallback.
 
@@ -8,13 +8,13 @@
 
 ## Key Features
 
-- **Real-Time 3D Animated Backdrop & Dark Glassmorphic UI** — Custom Java2D rendering featuring a perspective-projected 3D wave lattice, rotating wireframe cubes, connected 3D node mesh, and smoked-glass translucent cards.
-- **Role-Based Sign-In & Live Connection Indicator** — Authenticates users against MySQL (`users` table) with a pulsing live status indicator and automatic **Local SQL Mode** fallback when MySQL is unavailable.
-- **Animated KPI Summary Cards** — Smooth count-up metrics for **Total Products**, **Units in Stock**, **Inventory Value**, and **Reorder Alerts**.
-- **Visual Analytics** — Animated horizontal category valuation bar chart and segmented donut ring chart for stock health (`In Stock`, `Low Stock`, `Critical`, `Out of Stock`).
-- **Low-Stock Alert Workspace** — Dedicated navigation view with a live alert badge filtering all SKUs below the reorder threshold (`< 10` units).
-- **Search, Multi-Filter & CRUD Modals** — Instant search-as-you-type across product names, IDs, and descriptions, category/status dropdown filters, validated Add/Edit modal with live stock-value preview, and double-click row editing.
-- **CSV Export** — Export the currently filtered inventory catalog to a `.csv` file.
+- **Real-Time 3D Animated Backdrop & Dark Glassmorphic UI**: Custom Java2D rendering featuring a perspective-projected 3D wave lattice, rotating wireframe cubes, connected 3D node mesh, and smoked-glass translucent cards.
+- **Role-Based Sign-In & Live Connection Indicator**: Authenticates users against MySQL (`users` table) with a pulsing live status indicator and automatic **Local SQL Mode** fallback when MySQL is unavailable.
+- **Animated KPI Summary Cards**: Smooth count-up metrics for **Total Products**, **Units in Stock**, **Inventory Value**, and **Reorder Alerts**.
+- **Visual Analytics**: Animated horizontal category valuation bar chart and segmented donut ring chart for stock health (`In Stock`, `Low Stock`, `Critical`, `Out of Stock`).
+- **Low-Stock Alert Workspace**: Dedicated navigation view with a live alert badge filtering all SKUs below the reorder threshold (`< 10` units).
+- **Search, Multi-Filter & CRUD Modals**: Instant search-as-you-type across product names, IDs, and descriptions, category/status dropdown filters, validated Add/Edit modal with live stock-value preview, and double-click row editing.
+- **CSV Export**: Export the currently filtered inventory catalog to a `.csv` file.
 
 ---
 
