@@ -1,0 +1,29 @@
+# Environment & secret files
+.env
+.env.*
+*.env
+*.key
+*.pem
+credentials.json
+
+# Compiled output
+out/
+bin/
+build/
+target/
+*.class
+*.jar
+!lib/*.jar
+
+# IDE, logs & OS files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+nbproject/
+.DS_Store
+Thumbs.db
+*.log
+*.csv
